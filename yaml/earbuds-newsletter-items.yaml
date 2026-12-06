@@ -6,6 +6,33 @@ global:
 
 issues:
 
+
+- name: 'The 2026 Scary List: Halloween Podcast Picks'
+  opml: earbuds-podcast-recommendations-the-2026-scary-list-halloween-podcast-picks.opml
+  date: 2026-10-25
+  htmlUrl: https://newsletter.earbuds.audio/p/2026-scary-list-halloween-2026
+  podcasts:
+
+  - title: 'Afflicted: A Horror Thriller Audio Drama'
+    htmlUrl: https://art19.com/shows/afflicted
+    xmlUrl: https://rss.art19.com/afflicted
+
+  - title: Hellhound Country
+    htmlUrl: https://art19.com/shows/hellhound-country
+    xmlUrl: https://rss.art19.com/hellhound-country
+
+  - title: Partial Veil
+    htmlUrl: http://www.ylemmediaproductions.com/
+    xmlUrl: https://pinecast.com/feed/partial-veil
+
+  - title: Liars & Leeches
+    htmlUrl: https://www.liarsandleeches.com/
+    xmlUrl: https://feeds.acast.com/public/shows/641ca105bb606d001182d9e5
+
+  - title: OMINOUS THRILL
+    htmlUrl: https://art19.com/shows/ominous-thrill
+    xmlUrl: https://rss.art19.com/ominous-thrill
+
 - name: Everybody loves (podcasts about) boobs
   opml: earbuds-podcast-recommendations-everybody-loves-podcasts-about-boobs.opml
   date: 2026-10-18
