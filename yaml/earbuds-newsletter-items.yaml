@@ -6,6 +6,32 @@ global:
 
 issues:
 
+- name: 5 podcasts for when the family group chat gets messy (before Thanksgiving)
+  opml: earbuds-podcast-recommendations-5-podcasts-for-when-the-family-group-chat-gets-messy-before-thanksgiving.opml
+  date: 2025-11-23
+  htmlUrl: https://newsletter.earbuds.audio/p/family-group-chat-podcast-edition
+  podcasts:
+
+  - title: Legally Friends
+    htmlUrl: https://legallyfriends.com/
+    xmlUrl: https://rss.buzzsprout.com/2593983.rss
+
+  - title: Still Talking About It
+    htmlUrl: https://sites.libsyn.com/598185
+    xmlUrl: https://sites.libsyn.com/598185/rss
+
+  - title: We Married The Family
+    htmlUrl: https://www.wemarriedthefamily.com/
+    xmlUrl: https://media.rss.com/we-married-the-family/feed.xml
+
+  - title: Unsolicited Advice with Ashley and Taryne
+    htmlUrl: https://www.studio71.com/us/podcasts/
+    xmlUrl: https://feeds.megaphone.fm/STU7380197010
+
+  - title: Forever35
+    htmlUrl: http://www.forever35podcast.com/
+    xmlUrl: https://feeds.acast.com/public/shows/07ce3a4e-2327-4692-be49-74ad7628c0a0
+
 - name: 'Beyond Good and Bad: Podcasts That Embrace Complexity'
   opml: earbuds-podcast-recommendations-beyond-good-and-bad-podcasts-that-embrace-complexity.opml
   date: 2026-11-15
