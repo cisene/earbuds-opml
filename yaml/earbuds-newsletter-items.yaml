@@ -6,6 +6,32 @@ global:
 
 issues:
 
+- name: 'Beyond Good and Bad: Podcasts That Embrace Complexity'
+  opml: earbuds-podcast-recommendations-beyond-good-and-bad-podcasts-that-embrace-complexity.opml
+  date: 2026-11-15
+  htmlUrl: https://newsletter.earbuds.audio/p/podcasts-that-embrace-complex-stories-and-people
+  podcasts:
+
+  - title: 'In Her Defence: Breach of Trust'
+    htmlUrl: https://in-her-defence.simplecast.com/
+    xmlUrl: https://feeds.simplecast.com/rUa_m6ta
+
+  - title: If Books Could Kill
+    htmlUrl: https://www.patreon.com/IfBooksPod
+    xmlUrl: https://rss.buzzsprout.com/2040953.rss
+
+  - title: BETH'S DEAD
+    htmlUrl: http://www.bethsdead.com/
+    xmlUrl: https://feeds.libsyn.com/594490/rss
+
+  - title: Beyond All Repair
+    htmlUrl: https://www.wbur.org/podcasts/violation
+    xmlUrl: https://rss.wbur.org/violation/rss
+
+  - title: The Obit Project
+    htmlUrl: https://www.theobitproject.org/
+    xmlUrl: https://www.omnycontent.com/d/playlist/e09de6da-b14d-486a-8271-b19c00d572a0/e3c0351b-a6c4-45ff-ac15-b3fc00c064a0/0034ee29-5e31-42f9-9d8f-b3fc00c06bfa/podcast.rss
+
 - name: Millennial Optimism, Meet Millennial Nostalgia
   opml: earbuds-podcast-recommendations-millennial-optimism-meet-millennial-nostalgia.opml
   date: 2029-11-09
