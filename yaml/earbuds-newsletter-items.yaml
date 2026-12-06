@@ -6,6 +6,32 @@ global:
 
 issues:
 
+- name: Podcasts on Doing Good While Doing Business
+  opml: earbuds-podcast-recommendations-podcasts-on-doing-good-while-doing-business.opml
+  date: 2026-11-30
+  htmlUrl: https://newsletter.earbuds.audio/p/podcasts-business-for-good
+  podcasts:
+
+  - title: Business for Good Podcast
+    htmlUrl: http://www.businessforgoodpodcast.com/
+    xmlUrl: https://businessforgoodpodcast.libsyn.com/rss
+
+  - title: Hidden Brain
+    htmlUrl: https://www.siriusxm.com/
+    xmlUrl: https://feeds.simplecast.com/kwWc0lhf
+
+  - title: Giving Done Right
+    htmlUrl: http://givingdoneright.org/
+    xmlUrl: https://feeds.megaphone.fm/CEECE1839524396
+
+  - title: Outrage + Optimism
+    htmlUrl: https://shows.acast.com/outrage-optimism
+    xmlUrl: https://feeds.acast.com/public/shows/6781112bec40818e0b501b6a
+
+  - title: The Conscious Capitalists
+    htmlUrl: http://www.theconsciouscapitalists.com/
+    xmlUrl: https://feeds.transistor.fm/the-conscious-capitalists
+
 - name: 5 podcasts for when the family group chat gets messy (before Thanksgiving)
   opml: earbuds-podcast-recommendations-5-podcasts-for-when-the-family-group-chat-gets-messy-before-thanksgiving.opml
   date: 2025-11-23
