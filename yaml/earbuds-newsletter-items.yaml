@@ -6,6 +6,32 @@ global:
 
 issues:
 
+- name: Millennial Optimism, Meet Millennial Nostalgia
+  opml: earbuds-podcast-recommendations-millennial-optimism-meet-millennial-nostalgia.opml
+  date: 2029-11-09
+  htmlUrl: https://newsletter.earbuds.audio/p/millennial-pop-culture-podcast-recommendations
+  podcasts:
+
+  - title: No More Late Fees
+    htmlUrl: https://nomorelatefeespodcast.com/
+    xmlUrl: https://anchor.fm/s/520c76f8/podcast/rss
+
+  - title: 'Bruh Meets World: A Boy Meets World Fancast'
+    htmlUrl: https://linktr.ee/BruhMeetsWorld
+    xmlUrl: https://anchor.fm/s/133b8edc/podcast/rss
+
+  - title: Splat Attack Podcast
+    htmlUrl: https://splatattackpod.podbean.com/
+    xmlUrl: https://feed.podbean.com/splatattack2021/feed.xml
+
+  - title: Back to the Best
+    htmlUrl: http://bttbpodcast.com/
+    xmlUrl: https://anchor.fm/s/61fb0200/podcast/rss
+
+  - title: Dope Nostalgia
+    htmlUrl: https://dopenostalgia.podbean.com/
+    xmlUrl: https://feeds.acast.com/public/shows/6abc4d086ffb28f8d6f2a85f
+
 - name: 'Meet Your Neighbors: 5 Podcasts That Help Bring Us Closer'
   opml: earbuds-podcast-recommendations-meet-your-neighbors-5-podcasts-that-help-bring-us-closer.opml
   date: 2026-11-02
