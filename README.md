@@ -17,6 +17,7 @@ All collections are browseable and downloadable at [b19.se/data/opml/earbuds/](h
 
 | Weekly issus of the Earbuds Podcast Collective Newletters                           | Date       |
 | ----------------------------------------------------------------------------------- | ---------- |
+| [Meet Your Neighbors: 5 Podcasts That Help Bring Us Closer](https://b19.se/data/opml/earbuds/earbuds-podcast-recommendations-meet-your-neighbors-5-podcasts-that-help-bring-us-closer.opml) | 2026-11-02 |
 | [The 2026 Scary List: Halloween Podcast Picks](https://b19.se/data/opml/earbuds/earbuds-podcast-recommendations-the-2026-scary-list-halloween-podcast-picks.opml) | 2026-10-25 |
 | [Everybody loves (podcasts about) boobs](https://b19.se/data/opml/earbuds/earbuds-podcast-recommendations-everybody-loves-podcasts-about-boobs.opml) | 2026-10-18 |
 | [5 Podcasts About Families and Where We Come From](https://b19.se/data/opml/earbuds/earbuds-podcast-recommendations-5-podcasts-about-families-and-where-we-come-from.opml) | 2026-10-12 |

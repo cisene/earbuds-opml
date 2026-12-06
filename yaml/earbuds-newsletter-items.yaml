@@ -6,6 +6,31 @@ global:
 
 issues:
 
+- name: 'Meet Your Neighbors: 5 Podcasts That Help Bring Us Closer'
+  opml: earbuds-podcast-recommendations-meet-your-neighbors-5-podcasts-that-help-bring-us-closer.opml
+  date: 2026-11-02
+  htmlUrl: https://newsletter.earbuds.audio/p/meet-your-neighbors-5-podcasts-that-bring-us-closer
+  podcasts:
+
+  - title: 'Cultureful: Global Identity & Intergenerational Stories'
+    htmlUrl: https://linktr.ee/cultureful
+    xmlUrl: https://rss.buzzsprout.com/2271294.rss
+
+  - title: Radio Atlas
+    htmlUrl: https://www.radioatlas.org/series/radio-atlas/
+    xmlUrl: https://www.radioatlas.org/feed/podcast/
+
+  - title: Inheriting
+    htmlUrl: https://www.npr.org/podcasts/510380/inheriting
+    xmlUrl: https://publicfeeds.net/f/16462/feed-rss.xml
+
+  - title: All My Relations Podcast
+    htmlUrl: http://www.allmyrelationspodcast.com/
+    xmlUrl: https://rss.buzzsprout.com/262196.rss
+
+  - title: The Zarna Garg Family Podcast
+    htmlUrl: https://www.siriusxm.com/
+    xmlUrl: https://feeds.simplecast.com/196vcS1L
 
 - name: 'The 2026 Scary List: Halloween Podcast Picks'
   opml: earbuds-podcast-recommendations-the-2026-scary-list-halloween-podcast-picks.opml
